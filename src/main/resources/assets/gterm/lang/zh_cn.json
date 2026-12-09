@@ -1,0 +1,8 @@
+{
+  "itemGroup.gterm": "GTerm 终端",
+  "block.gterm.terminal": "终端",
+  "gterm.terminal.title": "终端",
+  "gterm.terminal.idle": "空闲",
+  "gterm.terminal.unknown": "没有宿主接管",
+  "gterm.terminal.driver_detached": "宿主已交还终端"
+}

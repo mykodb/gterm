@@ -1,0 +1,11 @@
+* text=auto
+
+# 终端回归样本是逐字节比对，不能被 CRLF/LF 转换
+*.raw -text
+*.screen -text
+
+# Windows 脚本保留 CRLF
+*.bat text eol=crlf
+
+*.jar binary
+*.png binary

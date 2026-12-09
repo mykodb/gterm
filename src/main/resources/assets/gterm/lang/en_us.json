@@ -1,0 +1,8 @@
+{
+  "itemGroup.gterm": "GTerm",
+  "block.gterm.terminal": "Terminal",
+  "gterm.terminal.title": "Terminal",
+  "gterm.terminal.idle": "Idle",
+  "gterm.terminal.unknown": "No handler",
+  "gterm.terminal.driver_detached": "Host released the terminal"
+}
