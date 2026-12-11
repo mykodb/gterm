@@ -1,7 +1,8 @@
 {
   "variants": {
-    "": {
-      "model": "gterm:block/terminal"
-    }
+    "facing=north": { "model": "gterm:block/terminal", "y": 180 },
+    "facing=east": { "model": "gterm:block/terminal", "y": 270 },
+    "facing=south": { "model": "gterm:block/terminal" },
+    "facing=west": { "model": "gterm:block/terminal", "y": 90 }
   }
 }
